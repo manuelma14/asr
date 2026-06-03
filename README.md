@@ -2,55 +2,57 @@
 ##### Realizado por Manuel Martínez Arranz (m.martineza.2024@alumnos.urjc.es)
 > [!IMPORTANT]
 > Instalación necesaria de dependencias!
-```
-pip install openai-whisper --break-system-packages
-pip install huggingface_hub --break-system-packages
-pip install transformers==4.44.0 --break-system-packages
-pip install "torch==2.4.0" --force-reinstall --break-system-packages
-pip install "numpy==1.26.4" --force-reinstall --break-system-packages
-pip install "numba==0.59.0" --break-system-packages
-```
-```
+> ``` console
+> pip install openai-whisper --break-system-packages
+> pip install huggingface_hub --break-system-packages
+> pip install transformers==4.44.0 --break-system-packages
+> pip install "torch==2.4.0" --force-reinstall --break-system-packages
+> pip install "numpy==1.26.4" --force-reinstall --break-system-packages
+> pip install "numba==0.59.0" --break-system-packages
+> ```
+Para ejecutar el ejemplo de clase usaremos:
+``` console
 cd ~/asr_ws
 source install/setup.bash
 ros2 launch simple_hri local_simple_hri.launch.py
 ```
-```
+``` console
 cd ~/asr_ws
 source install/setup.bash
 ros2 launch bt_examples drink_order_bt_example.launch.py
 ```
 ## Compilación y ejecución
 ### Terminal 1: simulación
-```
+``` console
 cd asr_ws
 colcon build --symlink-install
 source install/setup.bash
 ros2 launch kobuki simulation.launch.py
 ```
 ### Terminal 2: Nav2
-```
+``` console
 cd asr_ws
 colcon build --packages-select nav2_example --symlink-install
 source install/setup.bash
 ros2 launch kobuki navigation_sim.launch.py
-
 ```
 ### Terminal 3: HRI
-```
+``` console
 cd asr_ws
 source install/setup.bash
 ros2 launch simple_hri local_simple_hri.launch.py
 ```
 ### Terminal 4: waiter_bt
-```
+``` console
 cd prasr_ws
 colcon build --packages-select bt_examples
 source install/setup.bash
 ros2 run bt_examples waiter_bt
 ```
+> [!WARNING]
+> Aquello que vamos a implementar!
 ### Terminal 5: detección persona
-```
+``` console
 ros2 topic pub /person_detected std_msgs/msg/Bool "data: true" --once
 ```
 ## Paso 1: Preparación del entorno y capacidad de navegación
@@ -107,5 +109,7 @@ pose:
       y: -3.236024392543516
       z: 0.0
 ```
+> [!NOTE]
+> Guardaremos estas posiciones, ya que implementaremos un nodo BT llamado `NavigateTo`que nos permitirá desplazarnos a unas coordenadas concretas, que serán simplemente indicadas en el `Tree`.
 ## Paso 2: Capacidad de diálogo y detección de presencia
 Usaremos la opción 1, en la que se publicará de manera sintética en un `topic` la "presencia" de una persona mediante: `ros2 topic pub /person_detected std_msgs/Bool "data: true" --once`.
