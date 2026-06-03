@@ -19,3 +19,60 @@ cd ~/asr_ws
 source install/setup.bash
 ros2 launch bt_examples drink_order_bt_example.launch.py
 ```
+
+## Paso 1: Preparación del entorno y capacidad de navegación
+Al igual que en la práctica anterior, debemos comprobar que el láser y la odomotería funcionan correctamente, y que el robot dispone de un mapa y la capacidad de navegación (Nav2).
+### Coordenadas de ubicaciones relevantes
+> [!TIP]
+> `ros2 topic echo /amcl_pose` estima la posición actual del robot mediante `2D Pose Estimate`.
+
+Espera inicial (posición inicial al cargar el mapa):
+<img width="1862" height="869" alt="image" src="https://github.com/user-attachments/assets/f02213d7-32f6-4c91-a666-5268984217b6" />
+``` console
+manuelma@pc:~/asr_ws$ ros2 topic echo /amcl_pose
+header:
+  stamp:
+    sec: 14
+    nanosec: 400000000
+  frame_id: map
+pose:
+  pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+```
+Cliente (en frente de la mesa):
+<img width="1862" height="869" alt="image" src="https://github.com/user-attachments/assets/9194da02-1b07-49e1-ae49-05a31c9c84ff" />
+``` console
+manuelma@pc:~/asr_ws$ ros2 topic echo /amcl_pose
+header:
+  stamp:
+    sec: 105
+    nanosec: 0
+  frame_id: map
+pose:
+  pose:
+    position:
+      x: 4.9007371177707775
+      y: 0.21151195462558922
+      z: 0.0
+```
+Cocina (en frente de los fuegos):
+<img width="1838" height="837" alt="image" src="https://github.com/user-attachments/assets/a684b857-016f-4c15-8090-502c6c3c50ef" />
+``` console
+manuelma@pc:~/asr_ws$ ros2 topic echo /amcl_pose
+header:
+  stamp:
+    sec: 198
+    nanosec: 0
+  frame_id: map
+pose:
+  pose:
+    position:
+      x: 7.5447627778636255
+      y: -3.236024392543516
+      z: 0.0
+```
+## Paso 2: Capacidad de diálogo y detección de presencia
+Usaremos la opción 1, en la que se publicará de manera sintética en un `topic` la "presencia" de una persona mediante: `ros2 topic pub /person_detected std_msgs/Bool "data: true" --once`.
