@@ -1,4 +1,4 @@
-# PRÁCTICA 5: 
+# PRÁCTICA 5: Robot camarero – Misión con Behavior Trees
 > [!IMPORTANT]
 > Instalación necesaria de dependencias!
 ```
@@ -19,7 +19,39 @@ cd ~/asr_ws
 source install/setup.bash
 ros2 launch bt_examples drink_order_bt_example.launch.py
 ```
+## Compilación y ejecución
+### Terminal 1: simulación
+```
+cd asr_ws
+colcon build --symlink-install
+source install/setup.bash
+ros2 launch kobuki simulation.launch.py
+```
+### Terminal 2: Nav2
+```
+cd asr_ws
+colcon build --packages-select nav2_example --symlink-install
+source install/setup.bash
+ros2 launch kobuki navigation_sim.launch.py
 
+```
+### Terminal 3: HRI
+```
+cd asr_ws
+source install/setup.bash
+ros2 launch simple_hri local_simple_hri.launch.py
+```
+### Terminal 4: waiter_bt
+```
+cd prasr_ws
+colcon build --packages-select bt_examples
+source install/setup.bash
+ros2 run bt_examples waiter_bt
+```
+### Terminal 5: detección persona
+```
+ros2 topic pub /person_detected std_msgs/msg/Bool "data: true" --once
+```
 ## Paso 1: Preparación del entorno y capacidad de navegación
 Al igual que en la práctica anterior, debemos comprobar que el láser y la odomotería funcionan correctamente, y que el robot dispone de un mapa y la capacidad de navegación (Nav2).
 ### Coordenadas de ubicaciones relevantes
