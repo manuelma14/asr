@@ -408,17 +408,9 @@ TFSeekerNode::control_cycle()
   ros2 launch tf_seeker seeker.launch.py
 ```
 ## Vídeo evitación 
-<details>
-  <summary> Haz clic aquí</summary>
-  <br>
 
-  [![Ver vídeo en YouTube](https://img.youtube.com/vi/mtBP9e3f6b0/0.jpg)](https://youtu.be/mtBP9e3f6b0)
-</details>
+[![PRÁCTICA 3: evitacion obstaculo - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1796732550/video_to_markdown/images/youtube--mtBP9e3f6b0-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=mtBP9e3f6b0 "PRÁCTICA 3: evitacion obstaculo - YouTube")
 
 ## Vídeo general
-<details>
-  <summary> Haz clic aquí</summary>
-  <br>
 
-  [![Ver vídeo en YouTube](https://img.youtube.com/vi/TMwnX19x7qM/0.jpg)](https://youtu.be/TMwnX19x7qM)
-</details>
+[![PRÁCTICA 3: tf seeker - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1796732570/video_to_markdown/images/youtube--TMwnX19x7qM-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=TMwnX19x7qM "PRÁCTICA 3: tf seeker - YouTube")

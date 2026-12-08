@@ -282,9 +282,5 @@ data: Navegando hacia el waypoint 2
 
 ```
 A continuación se muestra un ejemplo de ejecución de una secuencia de cinco waypoints donde se muestra el funcionamiento y la política de reintentos:
-<details>
-  <summary> Haz clic aquí</summary>
-  <br>
 
-  [![Ver vídeo en YouTube](https://img.youtube.com/vi/F0s836a2W-w/0.jpg)](https://youtu.be/F0s836a2W-w)
-</details>
+[![PRÁCTICA 4: Navegación con Nav2 y patrullaje mediante FSM - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1796732592/video_to_markdown/images/youtube--F0s836a2W-w-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=F0s836a2W-w "PRÁCTICA 4: Navegación con Nav2 y patrullaje mediante FSM - YouTube")

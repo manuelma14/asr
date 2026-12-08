@@ -441,10 +441,5 @@ Basandonos en el ejemplo proporcionado `drink_order_client_tree.xml` y con la ay
 ```
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94cf83dc-394d-4320-8718-c970f152e320" />
 A continuación se muestra un ejemplo de ejecución hasta la llegada del cliente (no consigo hacer que reconozca correctamente una palabra en el micro):
-<details>
-  <summary> Haz clic aquí</summary>
-  <br>
 
-  [![Ver vídeo en YouTube](https://img.youtube.com/vi/HZ9Cuo2OjPU-w/0.jpg)](https://youtu.be/HZ9Cuo2OjPU)
-</details>
-
+[![PRÁCTICA 5: Robot camarero – Misión con Behavior Trees - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1796732635/video_to_markdown/images/youtube--HZ9Cuo2OjPU-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=HZ9Cuo2OjPU "PRÁCTICA 5: Robot camarero – Misión con Behavior Trees - YouTube")

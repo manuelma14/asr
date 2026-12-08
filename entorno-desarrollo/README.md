@@ -554,9 +554,4 @@ O, alternativamente, simplemente: `simulation`.
 - Para consultar el valor de un parámetro concreto: `ros2 param get <nombre_del_nodo> <nombre_del_parametro>`.
 - Para modificar el valor de un parámetro en tiempo de ejecución: `ros2 param set <nombre_del_nodo> <nombre_del_parametro> <valor>`.
 
-<details>
-  <summary> Haz clic aquí</summary>
-  <br>
-
-  [![Ver vídeo en YouTube](https://img.youtube.com/vi/7rG_yClvIh0/0.jpg)](https://youtu.be/7rG_yClvIh0)
-</details>
+[![PRÁCTICA 1: Entorno de desarrollo y ROS2 - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1796732500/video_to_markdown/images/youtube--7rG_yClvIh0-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=7rG_yClvIh0 "PRÁCTICA 1: Entorno de desarrollo y ROS2 - YouTube")

@@ -308,9 +308,5 @@ Finished <<< practica2 [2.65s]
 
 Summary: 1 package finished [3.03s]
 ```
-<details>
-  <summary> Haz clic aquí</summary>
-  <br>
 
-  [![Ver vídeo en YouTube](https://img.youtube.com/vi/LIRIYVt7_HQ/0.jpg)](https://youtu.be/LIRIYVt7_HQ)
-</details>
+[![PRÁCTICA 2: teleoperación reactiva con bumper - YouTube](https://res.cloudinary.com/marcomontalbano/image/upload/v1796732527/video_to_markdown/images/youtube--LIRIYVt7_HQ-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=LIRIYVt7_HQ "PRÁCTICA 2: teleoperación reactiva con bumper - YouTube")
