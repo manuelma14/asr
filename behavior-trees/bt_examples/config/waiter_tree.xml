@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4"
+      main_tree_to_execute="WaiterRobotTree">
+      
+  <BehaviorTree ID="WaiterRobotTree">
+    <Sequence name="CicloCompletoCamarero">
+      
+      <!-- PASO 1: Esperar a que llegue un cliente -->
+      <IsPersonDetected name="DetectarCliente"/>
+      
+      <!-- PASO 2: Ir a la zona del cliente -->
+      <NavigateTo name="IrAlCliente" 
+                  goal_x="4.9007371177707775" 
+                  goal_y="0.21151195462558922"/>
+      
+      <!-- PASO 3: Tomar la bebida -->
+      <SayTextClient name="PreguntarBebida" text="¡Hola! ¿Qué le pongo para beber?"/>
+      <RetryUntilSuccessful num_attempts="-1" name="BucleBebida">
+        <Sequence name="IntentoBebida">
+          <ListenTextClient name="EscucharBebida" recognized_text="{raw_order_bebida}"/>
+          <ExtractInfoClient name="ExtraerBebida" interest="bebida" full_text="{raw_order_bebida}" extracted_info="{drink_order}"/>
+        </Sequence>
+      </RetryUntilSuccessful>
+      <SayTextClient name="ConfirmarBebida" text="Perfecto, oído una de {drink_order}."/>
+
+      <!-- PASO 4: Tomar la comida -->
+      <SayTextClient name="PreguntarComida" text="¿Y para comer qué desea?"/>
+      <RetryUntilSuccessful num_attempts="-1" name="BucleComida">
+        <Sequence name="IntentoComida">
+          <ListenTextClient name="EscucharComida" recognized_text="{raw_order_comida}"/>
+          <ExtractInfoClient name="ExtraerComida" interest="comida" full_text="{raw_order_comida}" extracted_info="{food_order}"/>
+        </Sequence>
+      </RetryUntilSuccessful>
+      <SayTextClient name="ConfirmarComida" text="Muy bien, anotado una de {food_order}. Voy a cocina."/>
+
+      <!-- PASO 5: Navegar a la cocina -->
+      <NavigateTo name="IrALaCocina" 
+                  goal_x="7.5447627778636255" 
+                  goal_y="-3.236024392543516"/>
+
+      <!-- PASO 6: Simular recogida del pedido -->
+      <SayTextClient name="PedirACocina" text="Buenas, darme una de {drink_order} y una de {food_order}."/>
+      <Sleep msec="5000" name="EsperaPreparacionCocina"/>
+
+      <!-- PASO 7: Volver al cliente y entregar -->
+      <NavigateTo name="VolverAlCliente" 
+                  goal_x="4.9007371177707775" 
+                  goal_y="0.21151195462558922"/>
+      <SayTextClient name="EntregarPedido" text="Aquí tiene su {drink_order} y su {food_order}. ¡Que aproveche!"/>
+      <Sleep msec="3000" name="SimularEntregaAlimentos"/>
+
+      <!-- PASO 8: Volver al punto de espera -->
+      <NavigateTo name="RegresarAInicio" 
+                  goal_x="0.0" 
+                  goal_y="0.0"/>
+      <SayTextClient name="ListoNuevoCliente" text="He vuelto a mi puesto. Esperando nuevo cliente."/>
+
+    </Sequence>
+  </BehaviorTree>
+
+  <!-- Description of Node Models (used by Groot) -->
+  <TreeNodesModel>
+    <Condition ID="IsPersonDetected"/>
+    <Action ID="NavigateTo"
+            editable="true">
+      <input_port name="goal_x"/>
+      <input_port name="goal_y"/>
+    </Action>
+    <Action ID="ExtractInfoClient"
+            editable="true">
+      <input_port name="interest"/>
+      <input_port name="full_text"/>
+      <output_port name="extracted_info"/>
+    </Action>
+    <Action ID="ListenTextClient"
+            editable="true">
+      <output_port name="recognized_text"/>
+    </Action>
+    <Action ID="SayTextClient"
+            editable="true">
+      <input_port name="text"/>
+    </Action>
+  </TreeNodesModel>
+
+</root>

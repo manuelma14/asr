@@ -1,0 +1,60 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Página-1" id="ehWAwjaRjVdxGNR1uvjQ">
+    <mxGraphModel dx="487" dy="407" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#0050ef;strokeColor=#FF0000;" edge="1" parent="1" source="Ey33SO55tgNtw8zgfX6m-7" target="Ey33SO55tgNtw8zgfX6m-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#0050ef;strokeColor=#FF0000;" edge="1" parent="1" source="Ey33SO55tgNtw8zgfX6m-4" target="Ey33SO55tgNtw8zgfX6m-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#e51400;strokeColor=#3333FF;" edge="1" parent="1" source="Ey33SO55tgNtw8zgfX6m-1" target="Ey33SO55tgNtw8zgfX6m-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="320" />
+              <mxPoint x="120" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e51400;strokeColor=#3333FF;" edge="1" parent="1" source="Ey33SO55tgNtw8zgfX6m-1" target="Ey33SO55tgNtw8zgfX6m-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#3333FF;" edge="1" parent="1" source="Ey33SO55tgNtw8zgfX6m-1" target="Ey33SO55tgNtw8zgfX6m-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-1" value="" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-2" value="bumper_node" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="215" y="305" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-4" value="/parameter_events" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="140" y="220" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-5" value="/rosout" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="310" y="390" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-6" value="/cmd_vel" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="390" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-7" value="/events/bumper" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="290" y="220" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-16" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 0, 128);&quot;&gt;rcl_interfaces/msg/ParameterEvent&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="190" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-17" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 0, 128);&quot;&gt;kobuki_ros_interfaces/msg/BumperEevent&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="384" y="190" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-18" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 0, 128);&quot;&gt;rcl_interfaces/msg/Log&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="345" y="420" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ey33SO55tgNtw8zgfX6m-20" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 0, 128);&quot;&gt;geometry_msgs/msg/Twist&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="124" y="420" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
